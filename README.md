@@ -1,13 +1,17 @@
-# Aether Commons Kit
+# Aether Commons Kit (v2 — Sovereign Hybrid)
 
-A ready-to-run handoff kit for setting up a **three-agent research family** on
-Letta — one shared growing database, three specialists, cheap scheduled crons,
-and a ledger that keeps them coordinated.
+A ready-to-run handoff kit for setting up a **vendor-independent multi-agent research family** —
+one shared growing archive, specialist lanes, a **$0 GitHub Actions mechanical backbone**,
+portable scheduled reasoning agents (Antigravity, BYOK CLI, local LLMs, or optional Letta),
+and a public-repo truth ledger that keeps them coordinated without single-vendor lock-in.
 
-Built from real lessons running the Aetherforce Knowledge Vault (AFLinks):
-over **90,000** documents, a 5-volume book translation pipeline, a multi-site
-scraping queue, and a family of background agents that have been running for
-months.
+Built from real lessons running the [Aetherforce Knowledge Vault (`AFLinks`)](https://focusingpulse.github.io/AFLinks/):
+over **131,500** documents, a 5-volume book translation pipeline, an Endangered Archives Wayback
+radar, an interactive concept-lineage graph, and a fleet of background agents recovered cleanly
+after Letta's Nov 2026 free-tier pullback.
+
+> **New in v2:** Read [`SOVEREIGN_HYBRID.md`](./SOVEREIGN_HYBRID.md) first if you want your fleet to
+> survive provider pricing changes forever. The original Letta quick-start remains below as an optional runner.
 
 It also carries the part most kits leave out — **the security rules and the
 failure modes**, each one written down because we got it wrong first.
@@ -17,6 +21,7 @@ failure modes**, each one written down because we got it wrong first.
 ```
 aether-commons-kit/
 ├── README.md            ← you are here
+├── SOVEREIGN_HYBRID.md  ← v2 vendor-independent architecture ($0 GitHub Actions + portable agents)
 ├── ARCHITECTURE.md      ← the full blueprint: commons, specialists, ledger, economy
 ├── SECURITY.md          ← secrets, keys, access, and what leaks
 ├── STRUCTURES.md        ← LLCs, trusts, PMAs, 508(c)(1)(a) churches: the map and the traps
